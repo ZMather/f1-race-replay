@@ -2,11 +2,13 @@ import arcade
 import threading
 import time
 import numpy as np
-from src.ui_components import build_track_from_example_lap, LapTimeLeaderboardComponent, QualifyingSegmentSelectorComponent, RaceControlsComponent
-from src.ui_components import build_track_from_example_lap, LapTimeLeaderboardComponent, QualifyingSegmentSelectorComponent, LegendComponent
-from src.f1_data import get_driver_quali_telemetry
-from src.f1_data import FPS
+from src.ui_functions import build_track_from_example_lap
+from src.f1_data import (get_driver_quali_telemetry, FPS)
 from src.lib.time import format_time
+from src.ui_components.laptime_leaderboard_component import LapTimeLeaderboardComponent
+from src.ui_components.legend_component import LegendComponent
+from src.ui_components.qualifying_segment_selector_component import QualifyingSegmentSelectorComponent
+from src.ui_components.race_controls_component import RaceControlsComponent
 
 SCREEN_WIDTH = 1920
 SCREEN_HEIGHT = 1080

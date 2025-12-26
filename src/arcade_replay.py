@@ -1,4 +1,3 @@
-import os
 import arcade
 from src.interfaces.race_replay import F1RaceReplayWindow
 

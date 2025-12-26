@@ -2,13 +2,13 @@ import os
 import arcade
 import numpy as np
 from src.f1_data import FPS
-from src.ui_components import (
-    LeaderboardComponent, 
-    WeatherComponent, 
-    LegendComponent, 
-    DriverInfoComponent, 
-    RaceProgressBarComponent,
-    RaceControlsComponent,
+from src.ui_components.driver_info_component import DriverInfoComponent
+from src.ui_components.leaderboard_component import LeaderboardComponent
+from src.ui_components.legend_component import LegendComponent
+from src.ui_components.race_controls_component import RaceControlsComponent
+from src.ui_components.race_progress_bar_component import RaceProgressBarComponent
+from src.ui_components.weather_component import WeatherComponent
+from src.ui_functions import (
     extract_race_events,
     build_track_from_example_lap
 )
